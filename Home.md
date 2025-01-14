@@ -244,6 +244,21 @@ Klicken Sie auf die Marker, um mehr über die Tiere zu erfahren.
 Ticketbuchung: 
 Wählen Sie die gewünschte Ticketart und Anzahl aus, um die Gesamtpreise zu sehen.
 
+## Usability-Tests:
+### Wir haben die ganze Webseite gut durchgetestet:
+
+> Button
+
+> Links
+
+> Filterfunktionen
+
+> Walkthrough von Benutzeroberfläche wurde durchgeführt
+
+## Barrierefreiheit:
+
+> Unsere Webseite kann von allen Menschen genutzt werden
+
 ## Zukünftige Erweiterungen
 ### Backend-Integration: 
 Einführung einer echten Backend-Datenbank zur Speicherung von Tierdaten und Ticketkäufen.
@@ -255,4 +270,4 @@ Registrierungs- und Login-System für Benutzer.
 Hinzufügen von Routen und weiteren interaktiven Elementen auf der Karte.
 
 ### Mehrsprachigkeit: 
-Unterstützung für mehrere Sprachen.* * 
+Unterstützung für mehrere Sprachen.
